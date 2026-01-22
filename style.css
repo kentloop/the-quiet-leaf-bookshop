@@ -1,0 +1,105 @@
+    /* Custom styles for The Quiet Leaf Bookshop */
+
+/* Overall theme: Dark green to light green gradient background, white text */
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #F6FBF6;
+  background-image: url('thebanner/leaf-pattern.svg');
+  background-repeat: repeat;
+  background-size: 360px 240px;
+  font-family: "Georgia", serif;
+  color: #2E4F3E;
+}
+
+/* Banner Section */
+.banner {
+    background: linear-gradient(135deg, #0d4f3c 0%, #4caf50 100%);
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+/* Product Showcase Carousel */
+.product-showcase .carousel-bordered {
+    border: 2px solid white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Products Section */
+.products .card {
+    transition: transform 0.3s ease;
+    background-color: rgba(216, 255, 226, 0.9);
+    color: black;
+}
+
+.products .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* FAQs Section */
+.faqs {
+    background-color: rgba(255, 255, 255, 0.9);
+    color: black;
+}
+
+/* Footer */
+.footer {
+    background-color: #0d4f3c;
+    color: white;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .banner h1 {
+        font-size: 2rem;
+    }
+
+    .banner .lead {
+        font-size: 1rem;
+    }
+}
+
+/* Custom button styles */
+.btn-primary {
+    background-color: #4caf50;
+    border-color: #4caf50;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #388e3c;
+    border-color: #388e3c;
+}
+
+/* Navigation bar adjustments */
+.navbar-brand {
+    font-weight: bold;
+    color: white !important;
+}
+
+.navbar-nav .nav-link {
+    color: white !important;
+}
+
+/* Card image adjustments */
+.card-img-top {
+    height: 400px;
+    object-fit: cover;
+
+}
+
+/* Carousel controls */
+.carousel-control-prev,
+.carousel-control-next {
+    width: 5%;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 50%;
+}
